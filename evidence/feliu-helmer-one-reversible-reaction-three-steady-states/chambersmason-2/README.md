@@ -10,6 +10,8 @@ positive rate constants `l1, l2, c_i, kappa_i`, network (30) has at most three p
 at every steady state and can be removed, leaving a network of the same type. In the reduction below such an index would
 have `y_i = 1`.)
 
+**Priority note.** After this submission was prepared we found that Tomás Correia had posted an independent proof of Conjecture 4.1 two days earlier: *At most three positive steady states in fully open mass-action networks with one reversible reaction*, Zenodo, 9 December 2026, https://doi.org/10.5281/zenodo.25021451. That proof uses a concavity/Rolle argument on the net reaction flux and has a Lean 4 verification. The proof below was found independently and takes a different route: convexity of each term `G_j/eps`, reduced through an exact identity to an integer-weight moment inequality (Lemma M). We submit it as an independent proof with its own certificate, and credit Correia's work as earlier.
+
 The proof is elementary and complete. It uses no CAD and no case enumeration. `run.py` re-checks every algebraic identity in
 it with exact rational arithmetic, stress-tests every inequality on random and adversarial rational data, and re-certifies
 the three-steady-state witness. It builds on our PR #286 (the reduction and family (F)) and on PRs #182 and #259 (n = 2, and
